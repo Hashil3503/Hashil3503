@@ -5,7 +5,6 @@
 
 ### Contact
 - **Email**: kimmh3503@gmail.com
-- **GitHub**: [Hashil3503](https://github.com/Hashil3503)
 
 ### Education
 - **대구가톨릭대학교** 컴퓨터소프트웨어학부 컴퓨터공학전공 (2020.03 \~ 2026.02)
